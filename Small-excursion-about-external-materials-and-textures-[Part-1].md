@@ -14,7 +14,7 @@ You will find many files with that CAB-String (all ending _04) if you search cas
 If you do it right then you will find mat_cha_04.unity3d. Drag it into Sb3UGS.  
 
 Now refresh the Mesh by clicking it in the Mesh list.
-[ATTACH=CONFIG]12376[/ATTACH]
+![ExternalMatsAndTexs-03](https://user-images.githubusercontent.com/1881060/65832131-84bba900-e2c0-11e9-8ff7-0f9d58a5e4c6.jpg)
 
 Note two things:
 [list=1]
