@@ -13,6 +13,6 @@ Check that entry to link the current file with this file. The link is one way on
 Open the "Material & Texture Animator" by double clicking some materials and/or textures in mat_cha_02.unity3d.
 
 Switch to ca_head_06.unity3d, open Animator p_acs_head_veil_hut and select MeshRenderer acs_head_veil_hut_base. Open the selection for materials.
-[ATTACH=CONFIG]12547[/ATTACH]
+![ExternalMatsAndTexs2-03](https://user-images.githubusercontent.com/1881060/65832343-6bb3f780-e2c2-11e9-8466-ba6a975c4516.jpg)
 
 When you switch the material to such an external asset the material and textures are not copied into your file. You will not find a tab for Materials and Textures in your file. The submesh just references this material.
