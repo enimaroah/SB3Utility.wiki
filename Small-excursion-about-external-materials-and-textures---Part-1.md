@@ -1,5 +1,3 @@
-# **Small excursion about external materials and textures**
-
 The files are taken from Honey Select release version, but the principle applies to all Unity based games.
 
 Load cf_shorts_04.unity3d and open Animator p_cf_shorts_11_00.
