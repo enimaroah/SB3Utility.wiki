@@ -2,7 +2,7 @@ The files are taken from Honey Select release version, but the principle applies
 
 Load cf_shorts_04.unity3d and open Animator p_cf_shorts_11_00.
 Select Mesh cf_O_shorts_d and note the message in the Log window:
-cf_O_shorts_d[0] has an external Material [b]FileID=1[/b] PathID=-4868027318105399293
+cf_O_shorts_d[0] has an external Material **FileID=1** PathID=-4868027318105399293
 [ATTACH=CONFIG]12374[/ATTACH]
 Unselect the Animator. Nothing should be selected now.
 From the file's Options menu click "View Data". Last lines of the output are:
