@@ -23,11 +23,11 @@ Note two things:
 The grey foreground colour in the Object Tree marks external assets. Remaining question: why haven't all materials in that been loaded? The file with the shorts references only those four.
 
 Select the material and use "Copy -> New".
-[ATTACH=CONFIG]12378[/ATTACH]
-Local assets are black. Externals are grey. This is important when using them and since they have the same name they are marked accordingly.
-Note also that our shorts file got new tabs for Materials and Textures. This file didn't have any of them before and all types are registered.
-[u]Currently new types make this file invalid for the game![/u] You get a message in the game's log file:
-[color=red]The AssetBundle '{your file path}' can't be loaded because it was not built with the right version or build target.[/color]
+![ExternalMatsAndTexs-05](https://user-images.githubusercontent.com/1881060/65832215-175c4800-e2c1-11e9-97c5-d637e2dc8446.jpg)
+Local assets are black. Externals are grey. This is important when using them and since they have the same name they are marked accordingly.  
+Note also that our shorts file got new tabs for Materials and Textures. This file didn't have any of them before and all types are registered.  
+**Currently new types make this file invalid for the game!** You get a message in the game's log file:  
+**__The AssetBundle '{your file path}' can't be loaded because it was not built with the right version or build target.__**  
 In this case you have to change the Inventory offset in the file's menu. - Fixed in SB3UGS_v1.2.7 and later versions.
 [ATTACH=CONFIG]12379[/ATTACH]
 
