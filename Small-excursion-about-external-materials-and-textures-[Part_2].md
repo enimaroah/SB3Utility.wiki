@@ -5,7 +5,7 @@ Start Sb3UGS and open ca_head_06.unity3d alone.
 ca_head_06.unity3d has one external reference which is always shown **checked**.
 
 If you open another file which is unreferenced then this will be added to the list **unchecked**.
-[ATTACH=CONFIG]12546[/ATTACH]  
+![ExternalMatsAndTexs2-02](https://user-images.githubusercontent.com/1881060/65832328-55a63700-e2c2-11e9-84e5-830769e782e0.jpg)
 Here mat_cha_02.unity3d has been opened.
 
 Check that entry to link the current file with this file. The link is one way only. It points to mat_cha_02.unity3d in this case, but mat_cha_02.unity3d will not get linked to ca_head_06.unity3d. You will get a message for this in the Log window.
