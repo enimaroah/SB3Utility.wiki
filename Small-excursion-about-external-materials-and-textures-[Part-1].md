@@ -1,16 +1,13 @@
 The files are taken from Honey Select release version, but the principle applies to all Unity based games.
 
-Load cf_shorts_04.unity3d and open Animator p_cf_shorts_11_00.
-
-Select Mesh cf_O_shorts_d and note the message in the Log window:
-
+Load cf_shorts_04.unity3d and open Animator p_cf_shorts_11_00.  
+Select Mesh cf_O_shorts_d and note the message in the Log window:  
 cf_O_shorts_d[0] has an external Material **FileID=1** PathID=-4868027318105399293
 ![ExternalMatsAndTexs-01](https://user-images.githubusercontent.com/1881060/65831930-d19e8000-e2be-11e9-8707-0b9c53d6bf75.jpg)
-
-Unselect the Animator. Nothing should be selected now.
-From the file's Options menu click "View Data". Last lines of the output are:
-References
-   [b]FileID=1[/b]: guid=00000000-0000-0000-0000-000000000000 type=0 filePath="" assetPath="archive:/cab-05785cb2276d2d34983aef7c43515e6e/cab-05785cb2276d2d34983aef7c43515e6e"
+Unselect the Animator. Nothing should be selected now.  
+From the file's Options menu click "View Data". Last lines of the output are:  
+References  
+   [b]FileID=1[/b]: guid=00000000-0000-0000-0000-000000000000 type=0 filePath="" assetPath="archive:/cab-05785cb2276d2d34983aef7c43515e6e/cab-05785cb2276d2d34983aef7c43515e6e"  
 [ATTACH=CONFIG]12375[/ATTACH]
 
 Search in the whole [u]abdata[/u] folder for that Cab-String "[color=red]CAB[/color]-05785cb2276d2d34983aef7c43515e6e". I recommend TotalCommander for this.
