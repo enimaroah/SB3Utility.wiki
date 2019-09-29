@@ -1,7 +1,7 @@
 The files are taken from Honey Select release version, but the principle applies to all Unity based games.
 
 Start Sb3UGS and open ca_head_06.unity3d alone.  
-![ExternalMatsAndTexs2-01](https://user-images.githubusercontent.com/1881060/65832320-38716880-e2c2-11e9-9e69-e518612e121e.jpg)
+![ExternalMatsAndTexs2-01](https://user-images.githubusercontent.com/1881060/65832320-38716880-e2c2-11e9-9e69-e518612e121e.jpg)  
 ca_head_06.unity3d has one external reference which is always shown **checked**.
 
 If you open another file which is unreferenced then this will be added to the list **unchecked**.
