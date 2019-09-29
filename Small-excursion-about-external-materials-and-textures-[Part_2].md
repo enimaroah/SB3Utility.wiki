@@ -16,3 +16,4 @@ Switch to ca_head_06.unity3d, open Animator p_acs_head_veil_hut and select MeshR
 ![ExternalMatsAndTexs2-03](https://user-images.githubusercontent.com/1881060/65832343-6bb3f780-e2c2-11e9-8466-ba6a975c4516.jpg)
 
 When you switch the material to such an external asset the material and textures are not copied into your file. You will not find a tab for Materials and Textures in your file. The submesh just references this material.
+![ExternalMatsAndTexs2-04](https://user-images.githubusercontent.com/1881060/65832364-c77e8080-e2c2-11e9-8f87-75bc94e13e31.jpg)
