@@ -29,9 +29,8 @@ Note also that our shorts file got new tabs for Materials and Textures. This fil
 **Currently new types make this file invalid for the game!** You get a message in the game's log file:  
 **__The AssetBundle '{your file path}' can't be loaded because it was not built with the right version or build target.__**  
 In this case you have to change the Inventory offset in the file's menu. - Fixed in SB3UGS_v1.2.7 and later versions.
-[ATTACH=CONFIG]12379[/ATTACH]
-
-Now remove the external material cf_M_shorts_11_00. The mesh shows up like at the beginning. Though you could switch to the new local copy.
-Do something else instead and reload the shorts file! Two messages are shown in the Log:
-[color=red]The given key was not present in the dictionary.[/color]
+![ExternalMatsAndTexs-06](https://user-images.githubusercontent.com/1881060/65832243-538fa880-e2c1-11e9-90da-487001e4856c.jpg)
+Now remove the external material cf_M_shorts_11_00. The mesh shows up like at the beginning. Though you could switch to the new local copy.  
+Do something else instead and reload the shorts file! Two messages are shown in the Log:  
+**__The given key was not present in the dictionary.__**
 Remember we have removed the material from the material file which is still in Sb3UGS. If you see this message then usually a file is broken. This can happen e.g. when you edit files standalone and Sb3UGS doesn't even know the referencing file.
