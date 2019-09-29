@@ -19,7 +19,7 @@ Now refresh the Mesh by clicking it in the Mesh list.
 Note two things:
 *The Material has been loaded and Textures too, because they are in the same file.
 *In the mat file more materials have been loaded (shown in bold face). But they are not available for selection yet. To use **loaded** resources either close and reopen the Animator or switch to the Object Tree and press "Refresh" at the bottom.
-[ATTACH=CONFIG]12377[/ATTACH]  
+![ExternalMatsAndTexs-04](https://user-images.githubusercontent.com/1881060/65832196-f72c8900-e2c0-11e9-955d-181a597d2657.jpg)
 The grey foreground colour in the Object Tree marks external assets. Remaining question: why haven't all materials in that been loaded? The file with the shorts references only those four.
 
 Select the material and use "Copy -> New".
