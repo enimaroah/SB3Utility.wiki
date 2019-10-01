@@ -8,7 +8,7 @@ Before doing this tutorial prepare your Gimp with the DDS plugin.
 [4]: Either switch to the Material list or click directly on cf_m_eyeline_00_up in "Materials used".  
 ![EyeLashes02-external_mat](https://user-images.githubusercontent.com/1881060/65986231-c052a080-e483-11e9-9f87-cc49bc6be191.png)  
 [5]: The file bo_head_00.unity3d includes references to other files. But it uses CABinet names and not file names. There is a hint for such file names in the AssetBundle asset. Sb3UGS can dump this information into the Log window.  
-![EyeLashes03a-assetbundle](https://user-images.githubusercontent.com/1881060/65986232-c052a080-e483-11e9-976e-8d6dda6e7aee.png)![EyeLashes03b-references](https://user-images.githubusercontent.com/1881060/65986233-c052a080-e483-11e9-8a6b-71b27faaeaa1.png)  
+![EyeLashes03a-assetbundle](https://user-images.githubusercontent.com/1881060/65986232-c052a080-e483-11e9-976e-8d6dda6e7aee.png) ![EyeLashes03b-references](https://user-images.githubusercontent.com/1881060/65986233-c052a080-e483-11e9-8a6b-71b27faaeaa1.png)  
 AssetBundle information and references may or may not have the same order. We need to try.  
 [6]: Open the correct file. Then refresh the Material editor with a click on the Material again.  
 ![EyeLashes04-ext_tex](https://user-images.githubusercontent.com/1881060/65986234-c052a080-e483-11e9-9a6c-f3394d5c51fe.png)  
