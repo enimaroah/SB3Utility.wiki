@@ -9,7 +9,7 @@ Textures will also require to be edited outside of Sb3UGS, with Gimp e.i.
 ### Exercise for starters
 One of the first things to do is to learn the "Production Cycle". This includes learning where game files are located and what they include. Use Sb3UGS for browsing the contents of each file. Similar names have similar contents, so one of them is enough.
 
-ProdCycle_01.png
+(https://user-images.githubusercontent.com/1881060/68697627-834bf480-057f-11ea-9241-b84690c4a9d0.png)
 
 On the left hand side you can see files with several tabs for their content categories. If a file includes Animators then that tab is shown immediately after opening. Open Animators with a double click.
 Then use the "Object Tree" and the lists for Meshes, Materials and Textures for selecting assets for editing and exporting.
