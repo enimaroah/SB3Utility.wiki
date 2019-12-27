@@ -9,8 +9,7 @@ Required: Dark extension
 
 2) face_preset_33 - copied from face_preset_50, ID is new headId: 202
 
-> ID	Kind	Possess	Name	MainManifest	MainAB	MainData  
-> 202	0	1	Extra Head		chara/bo_head_33.unity3d	preset_head_04
+![image](https://user-images.githubusercontent.com/1881060/71534988-e1038880-2902-11ea-97ee-4917429a9b43.png)
 
 ### Geometry file
 bo_head_33.unity3d was created from an empty unity3d file with pasted head Animator.
