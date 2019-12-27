@@ -4,8 +4,7 @@ Required: Dark extension
 
 1) bo_head_33 - copied from bo_head_50, ID is new headId: 202
 
-> ID	Kind	Possess	Name	MainManifest	MainAB	MainData	ShapeAnime	MatManifest	MatAB	MatData	MainTexAB	MainTex	ColorMaskAB	ColorMaskTex	ThumbAB	ThumbTex	Preset  
-> 202	0	2	Extra Head		chara/bo_head_33.unity3d	p_cf_head_01	cf_anmShapeHead_04		chara/bo_head_33.unity3d	cf_m_face_01	chara/bo_head_33.unity3d	cf_face_01_t	chara/bo_head_33.unity3d	cf_face_01_mc	chara/thumb/bo_head_00.unity3d	p_cf_head_00	preset_head_04
+![image](https://user-images.githubusercontent.com/1881060/71535018-16a87180-2903-11ea-85b7-d32a581ed393.png)
 
 2) face_preset_33 - copied from face_preset_50, ID is new headId: 202
 
