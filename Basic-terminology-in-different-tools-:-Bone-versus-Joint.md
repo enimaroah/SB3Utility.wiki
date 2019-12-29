@@ -4,7 +4,7 @@ cf_j_ring04_L is a leaf joint, in Maya. But in Sb3UGS you see Transforms and Bon
 
 To make is short, the naming "Bones" in Sb3UGS is wrong. But I will leave it as it is only for traditional reason. 
 
-![image](https://user-images.githubusercontent.com/1881060/71558257-541b1500-2a51-11ea-8155-055747aa1fe6.png) 
+![image](https://user-images.githubusercontent.com/1881060/71558786-0e614b00-2a57-11ea-90e1-91d84ac51947.png) 
 
 The same scene in Sb3UGS. Huh, where is the leaf joint/bone?
 
