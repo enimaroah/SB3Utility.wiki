@@ -14,8 +14,6 @@ And it shows bones from its joint position growing bigger against its root which
 ![image](https://user-images.githubusercontent.com/1881060/71558281-a2c8af00-2a51-11ea-893a-fead489c42da.png)
 
 cf_j_ring03_L is not a leaf bone, but the last in the chain which the body has weights for.
-The meaning of this? When you rotate cf_j_ring04_L - the real leaf - no vertex will change its position. The body mesh has no weights for it.
-
-You could delete the animation track and the Transform in the hierarchy and the animation would look the same.
+The meaning of this? When you rotate cf_j_ring04_L - the real leaf - no vertex will change its position. The body mesh has no weights for it. You could delete the animation track and the Transform in the hierarchy and the animation would look the same.
 
 Not so, if you would make cf_j_ring04_L a bone with weights for it in the tips of that ring finger. Then the animation track with the same name would be considered when the animation is played.
