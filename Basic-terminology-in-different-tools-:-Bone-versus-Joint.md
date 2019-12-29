@@ -11,7 +11,7 @@ The same scene in Sb3UGS. Huh, where is the leaf joint/bone?
 Sb3UGS shows only bones of the list in the hierarchy below the SkinnedMeshRenderer node in the Object Tree.
 And it shows bones from its joint position growing bigger against its root which is the parent bone.
 
-![image](https://user-images.githubusercontent.com/1881060/71558281-a2c8af00-2a51-11ea-893a-fead489c42da.png)
+![image](https://user-images.githubusercontent.com/1881060/71558797-2cc74680-2a57-11ea-8cee-15a6685154a5.png)
 
 cf_j_ring03_L is not a leaf bone, but the last in the chain which the body has weights for.
 The meaning of this? When you rotate cf_j_ring04_L - the real leaf - no vertex will change its position. The body mesh has no weights for it. You could delete the animation track and the Transform in the hierarchy and the animation would look the same.
