@@ -1,6 +1,7 @@
 ![image](https://user-images.githubusercontent.com/1881060/71558227-10c0a680-2a51-11ea-9256-0883aa9b9fd5.png) 
 
 cf_j_ring04_L is a leaf joint, in Maya. But in Sb3UGS you see Transforms and Bones. 
+
 To make is short, the naming "Bones" in Sb3UGS is wrong. But I will leave it as it is only for traditional reason. 
 The same scene in Sb3UGS. Huh, where is the leaf joint/bone?
 Sb3UGS shows only bones of the list in the hierarchy below the SkinnedMeshRenderer node in the Object Tree.
