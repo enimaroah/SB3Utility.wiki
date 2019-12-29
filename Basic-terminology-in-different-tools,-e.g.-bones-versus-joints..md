@@ -7,6 +7,7 @@ To make is short, the naming "Bones" in Sb3UGS is wrong. But I will leave it as 
 ![image](https://user-images.githubusercontent.com/1881060/71558257-541b1500-2a51-11ea-8155-055747aa1fe6.png) 
 
 The same scene in Sb3UGS. Huh, where is the leaf joint/bone?
+
 Sb3UGS shows only bones of the list in the hierarchy below the SkinnedMeshRenderer node in the Object Tree.
 And it shows bones from its joint position growing bigger against its root which is the parent bone.
 cf_j_ring03_L is not a leaf bone, but the last in the chain which the body has weights for.
