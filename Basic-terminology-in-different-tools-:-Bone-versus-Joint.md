@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/1881060/71558227-10c0a680-2a51-11ea-9256-0883aa9b9fd5.png) 
+![image](https://user-images.githubusercontent.com/1881060/71558772-f8538a80-2a56-11ea-879f-ba2ade810eef.png) 
 
 cf_j_ring04_L is a leaf joint, in Maya. But in Sb3UGS you see Transforms and Bones.
 
