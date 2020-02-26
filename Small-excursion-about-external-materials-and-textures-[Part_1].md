@@ -9,7 +9,7 @@ From the file's Options menu click "View Data". Last lines of the output are:
 References  
    **FileID=1**: guid=00000000-0000-0000-0000-000000000000 type=0 filePath="" assetPath="archive:/cab-05785cb2276d2d34983aef7c43515e6e/cab-05785cb2276d2d34983aef7c43515e6e"  
 ![ExternalMatsAndTexs-02](https://user-images.githubusercontent.com/1881060/65831974-57bac680-e2bf-11e9-8760-402435bf7ce9.jpg)
-Search in the whole **abdata** folder for that Cab-String "**__CAB__**-05785cb2276d2d34983aef7c43515e6e" or limit your search to the files at the end of "Dump AssetBundle". I recommend TotalCommander for this.  
+Search in the whole **abdata** folder for that Cab-String "**__CAB__**-05785cb2276d2d34983aef7c43515e6e" or limit your search to the files at the end of "**Dump AssetBundle**". I recommend TotalCommander for this.  
 You will find many files with that CAB-String (all ending _04) if you search case insensitive!  
 If you do it right then you will find mat_cha_04.unity3d. Drag it into Sb3UGS.  
 
