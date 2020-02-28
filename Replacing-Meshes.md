@@ -11,6 +11,8 @@ The first option in the replacement dialog is the target parent frame. In this f
 
 The **Replace** method will replace any existing bonelist - none of the bones of the destination mesh will be present in the result. With this method no submesh of the destination mesh will be present in the result, regardless of replacement options of the submesh in the workspace.
 
+![image](https://user-images.githubusercontent.com/1881060/75545086-a2369f80-5a25-11ea-8fd2-87fe4526ccd3.png)
+
 **Merge** will retain all destination bones and merge the bones from the imported mesh to the result. The destination submeshes will remain in the result, except when they are replaced from imported submeshes with checked **Replace Original Submesh** option.
 
 The imported mesh may not contain normals, tangents or bone weights (MQO files). The **Normals** and **Bones** option are changed to **Copy Nearest**. **Replace** would copy normals, tangents and bone information along with the vertex position. So **Replace** can only be used if you have that information in the imported file (FBX). **Copy In Order** copies the information like **Nearest**, but not based on the distance of vertices, but instead just one by one, from the first destination vertex to the first imported, second to second, and so on. Use this mode after morphing meshes!
