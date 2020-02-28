@@ -1,6 +1,6 @@
 One of the most important functions for modding games is the replacement of meshes. Depending on the 3d editor used there are obstacles to take. Not every file format available for exchange can transport all required information. The replacement function in Sb3UGS can help to fill such gaps by using existing information from the mesh already present.  
 
-The focus of this post is on skinned meshes. A skinned mesh is deformed in the game depending on the movements (usually rotation) of bones. Example: you model a whole arm in one piece (one submesh), but want it to be able to bent at the elbow, hand and fingers. Whereever a mesh bends one bone ends and another begins. Therefore other programs like Maya let you handle joints, and indeed bones in Sb3UGS are inaccurately named.
+The focus here is on skinned meshes. A skinned mesh is deformed in the game depending on the movements (usually rotation) of bones. Example: you model a whole arm in one piece (one submesh), but want it to be able to bent at the elbow, hand and fingers. Whereever a mesh bends one bone ends and another begins. Therefore other programs like Maya let you handle joints, and indeed bones in Sb3UGS are inaccurately named.
 
 Seen from the perspective of the bone: vertices follow the movement of upto four bones. How much they follow a specific bone is defined by a weight for that bone. And as just said, the vertex can store four weights.
 
