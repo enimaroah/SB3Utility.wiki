@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/1881060/71558772-f8538a80-2a56-11ea-879f-ba2ade810eef.png) 
+![image](https://user-images.githubusercontent.com/1881060/76703517-8c3a0780-66d2-11ea-93f5-b05cb43ffb50.png)
 
 cf_j_ring04_L is a joint, in Maya. But in Sb3UGS you see only Transforms and Bones.
 
