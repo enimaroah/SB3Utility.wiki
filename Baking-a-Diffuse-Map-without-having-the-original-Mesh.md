@@ -10,7 +10,7 @@ The destination game here is KK, but the principle is universal.
 
 ![image](https://user-images.githubusercontent.com/1881060/76866657-b91e2400-6864-11ea-8cc6-01208316a5d5.png)
 
-4. Use the `UV Toolkit` to its fullest to show the texture on the duplicated mesh. In this example the orignal shells are gone and have been sewn to a single shell. Proportions are nearly original. Therefore, the UVs leave the unity square, but the original texture's transparency covers that anyway.
+4. Use the `UV Toolkit` to its fullest to show the texture on the duplicated mesh. In this example the orignal shells are gone and have been sewn to a single shell. Proportions are nearly original. Therefore, the UVs leave the unit square, but the original texture's transparency covers that anyway.
 
 5. Switch to the "Rendering" menu, and open Lighting/Shading -> `Transfer Maps...`  
 Note the small trick for the Alpha map to use the **`identical`** path of the Diffuse color map!
