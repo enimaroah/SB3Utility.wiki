@@ -1,5 +1,3 @@
-State of this document: unfinished, but nearly done.
-
 We begin the cycle with an import from Sb3UGS. I had exported the original long KK gloves, and imported the FBX in Blender 2.90.1.
 
 ![KK_Clothes_Cycle 1](https://user-images.githubusercontent.com/1881060/96248995-c93de380-0fac-11eb-914f-6b21cf5bfe37.png) 
