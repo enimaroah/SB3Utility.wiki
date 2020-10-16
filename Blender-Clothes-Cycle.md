@@ -16,15 +16,25 @@ Great, now revert the Armature's rotation back to 90. Next **Apply** the mesh's 
 
 ![KK_Clothes_Cycle 4](https://user-images.githubusercontent.com/1881060/96249008-cf33c480-0fac-11eb-9be5-1d633681c0ee.png) 
 
-Even better, the mesh looks like shortly after import, but it is now corrected and allow to be exported. The FBX exporter does it right here.
+Even better, the mesh looks like shortly after import, but it is now corrected and allows to be exported. The FBX exporter does it right here.
 
-In Unity editor we create an AssetBundle for the gloves: 
+In Unity editor we create an AssetBundle file for the gloves: 
 
-In your project folder is an Assets/Editor folder e.g. ...\KKModdingTools\Assets\Editor. The following script will never be executed from the game, it is for Unity editor itself. See [BlenderFBX_Postprocessor.cs](https://github.com/enimaroah/SB3Utility/wiki/BlenderFBX_Postprocessor.cs). 
+In your project folder is an Assets/Editor folder e.g. ...\KKModdingTools\Assets\Editor. The following script will never be executed from the game, it is for Unity editor itself and removes unused bones from the imported meshes: [BlenderFBX_Postprocessor.cs](https://github.com/enimaroah/SB3Utility/wiki/BlenderFBX_Postprocessor.cs). 
+1. Select the FBX file. I had put it into ...\KKModdingTools\Assets\Mods. Change the import options. Dont forget to **Apply**. 
 
 ![KK_Clothes_Cycle 7](https://user-images.githubusercontent.com/1881060/96249100-f7bbbe80-0fac-11eb-8733-4168631a9288.png) 
 
-![KK_Clothes_Cycle 8](https://user-images.githubusercontent.com/1881060/96249103-f9858200-0fac-11eb-9585-f532a2fa72fe.png)
+2. Drag the FBX file somewhere into the scene. Expand it there to reach p_o_gloves_long. Set the Layer to CHARA, confirm that you want that for childs as well, add a ChaClothesComponent MB in which you register the SkinnedMeshRenderer in rendNormal. 
+
+3. Drag p_o_gloves_long down to create a prefab and assign an AssetBundle filename. 
+
+![KK_Clothes_Cycle 8](https://user-images.githubusercontent.com/1881060/96249103-f9858200-0fac-11eb-9585-f532a2fa72fe.png) 
+
+Then build the AssetBundle, or zipmod and test it in game. 
+
 ![KK_Clothes_Cycle 9](https://user-images.githubusercontent.com/1881060/96249110-fbe7dc00-0fac-11eb-9260-473586a9cdb3.png)
 
+Inspecting the AssetBundle has some surprises from us. 
 ![KK_Clothes_Cycle 10](https://user-images.githubusercontent.com/1881060/96248915-a9a6bb00-0fac-11eb-95ea-ca9da3dc9750.png)
+.. later ...
