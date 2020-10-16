@@ -1,4 +1,4 @@
-A stub for now. Only hosting the images. Explanation will follow.
+State of this document: unfinished, but nearly done.
 
 We begin the cycle with an import from Sb3UGS. I had exported the original long KK gloves, and imported the FBX in Blender 2.90.1.
 
