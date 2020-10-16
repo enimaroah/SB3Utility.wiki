@@ -35,6 +35,6 @@ Then build the AssetBundle, or zipmod and test it in game.
 
 ![KK_Clothes_Cycle 9](https://user-images.githubusercontent.com/1881060/96249110-fbe7dc00-0fac-11eb-9260-473586a9cdb3.png)
 
-Inspecting the AssetBundle has some surprises from us. 
+Inspecting the AssetBundle has some surprises for us. 
 ![KK_Clothes_Cycle 10](https://user-images.githubusercontent.com/1881060/96248915-a9a6bb00-0fac-11eb-95ea-ca9da3dc9750.png)
 .. later ...
