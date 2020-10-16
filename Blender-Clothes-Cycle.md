@@ -6,7 +6,7 @@ A stub for now. Only hosting the images. Explanation will follow.
 ![KK_Clothes_Cycle 4](https://user-images.githubusercontent.com/1881060/96249008-cf33c480-0fac-11eb-9be5-1d633681c0ee.png)
 
 Unity editor: 
-In your project folder is an Assets/Editor folder e.g. ...\KKModdingTools\Assets\Editor. The following script will never be executed from the game, it is for Unity editor itself. I named it BlenderFBX_Postprocessor.cs 
+In your project folder is an Assets/Editor folder e.g. ...\KKModdingTools\Assets\Editor. The following script will never be executed from the game, it is for Unity editor itself. See [BlenderFBX_Postprocessor.cs](https://github.com/enimaroah/SB3Utility/wiki/BlenderFBX_Postprocessor.cs). 
  
 
 ![KK_Clothes_Cycle 7](https://user-images.githubusercontent.com/1881060/96249100-f7bbbe80-0fac-11eb-8733-4168631a9288.png)
