@@ -7,7 +7,7 @@ A stub for now. Only hosting the images. Explanation will follow.
 
 Unity editor:
 In your project folder is an Assets/Editor folder e.g. ...\KKModdingTools\Assets\Editor. The following script will never be executed from the game, it is for Unity editor itself. I named it BlenderFBX_Postprocessor.cs 
-
+ 
 ` 
 using System.Collections.Generic;
 using UnityEngine;
