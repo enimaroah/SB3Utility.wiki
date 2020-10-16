@@ -20,7 +20,7 @@ Even better, the mesh looks like shortly after import, but it is now corrected a
 
 In Unity editor we create an AssetBundle file for the gloves: 
 
-In your project folder is an Assets/Editor folder e.g. ...\KKModdingTools\Assets\Editor. The following script will never be executed from the game, it is for Unity editor itself and removes unused bones from the imported meshes: [BlenderFBX_Postprocessor.cs](https://github.com/enimaroah/SB3Utility/wiki/BlenderFBX_Postprocessor.cs). 
+In your project folder is an Assets/Editor folder e.g. ...\KKModdingTools\Assets\Editor. The following script will never be executed from the game, it is for Unity editor itself and removes unused bones from the imported meshes: [BlenderFBX_Postprocessor.cs](https://github.com/enimaroah/3D-Misc/blob/master/Unity/BlenderFBX_Postprocessor.cs). 
 1. Select the FBX file. I had put it into ...\KKModdingTools\Assets\Mods. Change the import options. Dont forget to **Apply**. 
 
 ![KK_Clothes_Cycle 7](https://user-images.githubusercontent.com/1881060/96249100-f7bbbe80-0fac-11eb-8733-4168631a9288.png) 
