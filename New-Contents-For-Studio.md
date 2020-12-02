@@ -12,4 +12,8 @@ This brings us to the counterpart of list files which integrate all other conten
 2. **VoiceCategory_18_39** has an odd name! Yes, the first number in original category definitions is the filename and original filenames for list entries have only two digits. But those two digits are not tested for validity. You can use any two digits. The second number is our defined group id. So this example defines three categories.
 3. For each category there is a **Voice_{group id}_{category id}**. Each is a list of entries - sounds here. The first line in each of them seems to be a comment. The second line gives all columns a name. It is most likely not checked. You could translate it or leave it as it is. But further lines must be filled correctly. This is where you define your items and in this case sounds.
 
-![image](https://user-images.githubusercontent.com/1881060/100922681-78dc0000-34de-11eb-8149-a7f26e56f3e5.png)
+![image](https://user-images.githubusercontent.com/1881060/100922681-78dc0000-34de-11eb-8149-a7f26e56f3e5.png) 
+
+Finally the file with the contents: 
+
+![image](https://user-images.githubusercontent.com/1881060/100926290-7f20ab00-34e3-11eb-8b1f-a08b548673bf.png)
