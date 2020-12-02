@@ -2,9 +2,13 @@
 
 The studio begins with loading all AssetBundleManifests files. They are stored in the **abdata** folder without extension. But they are regular AssetBundle files.
 
-In this example we add some sounds. So the AssetBundleManifest file had been named **studioNewSounds**.
-![image](https://user-images.githubusercontent.com/1881060/100921051-4fba7000-34dc-11eb-80c8-e2b769c322ec.png)
+In this example we add some sounds. So the AssetBundleManifest file had been named **studioNewSounds**. 
+![image](https://user-images.githubusercontent.com/1881060/100921051-4fba7000-34dc-11eb-80c8-e2b769c322ec.png) 
 
-This brings us to the counterpart of list files which integrate all other contents like accessories, clothes, heads, animations, etc. For the studio the list files are stored in studio/info. As can be seen in the AssetBundleManifest our list file for new sounds is called **NewSounds.unity3d**.
+This brings us to the counterpart of list files which integrate all other contents like accessories, clothes, heads, animations, etc. For the studio the list files are stored in studio/info. As can be seen in the AssetBundleManifest our list file for new sounds is called **NewSounds.unity3d**. 
+
+![image](https://user-images.githubusercontent.com/1881060/100923074-f4d64800-34de-11eb-9efe-86569fdc8dcd.png) 
+1. Lets begin with **VoiceGroup_NewSounds**. "VoiceGroup_" must be followed by the list filename without extension. And as "group" suggests it defines the group with a group id and a display name. So this example defines group 39.
+2. **VoiceCategory_18_39** has an odd name! Yes, the first number in original category definitions has the filename and original filenames for list entries have only two digits. But those two digits are not tested for validity. You can use any two digits. The second number is our defined group id.
 
 ![image](https://user-images.githubusercontent.com/1881060/100922681-78dc0000-34de-11eb-8149-a7f26e56f3e5.png)
