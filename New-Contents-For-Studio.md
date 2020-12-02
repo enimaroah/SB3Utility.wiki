@@ -7,3 +7,4 @@ In this example we add some sounds. So the AssetBundleManifest file had been nam
 
 This brings us to the counterpart of list files which integrate all other contents like accessories, clothes, heads, animations, etc. For the studio the list files are stored in studio/info. As can be seen in the AssetBundleManifest our list file for new sounds is called **NewSounds.unity3d**.
 
+![image](https://user-images.githubusercontent.com/1881060/100922681-78dc0000-34de-11eb-8149-a7f26e56f3e5.png)
