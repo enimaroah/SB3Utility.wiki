@@ -48,3 +48,5 @@ We still need the AssetBundleManifest for loading our list file. We can use the 
  ![image](https://user-images.githubusercontent.com/1881060/101074451-054ef700-35a1-11eb-82c2-14c17ff5f92a.png) 
 
  Finally "Save as..." into the folder and with the name you had used in the list entry. 
+ 
+ ![image](https://user-images.githubusercontent.com/1881060/101074752-6971bb00-35a1-11eb-82bd-dda9a1d8e10c.png)
