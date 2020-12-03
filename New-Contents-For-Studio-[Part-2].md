@@ -1,6 +1,6 @@
 ### Integration and Making of a 3DSE Sound Item - the hard modded way
 
-Such a 3DSE item is like other studio items but plays a sound with a volume according to the distance of the camera. The integration is a little easier than for an AudioClip, but making the contents is harder.
+Such a 3DSE item is like other studio items but plays a sound with diminishing volume according to the distance of the camera. The integration is a little easier than for an AudioClip, but making the contents is harder.
 
 We still need the AssetBundleManifest for loading our list file. We can use the one we already created in the first part. And when we do we can also use our list file and simply add new lists to it. 
 1. In this example the 3DSE group (ID 11) and the original 環境音 category (ID 40) is extended with a new sound item. So in 00.unity3d you would select ItemList_00_11_40 and mark it for copying: 
@@ -17,4 +17,5 @@ We still need the AssetBundleManifest for loading our list file. We can use the 
  
  ![image](https://user-images.githubusercontent.com/1881060/101066407-a5ebe980-3596-11eb-8da3-d87f9b3a755e.png) 
  
-2. Now the harder part for the contents file begins.
+2. Now the harder part for the contents file begins. We already know how to "Mark for Copying" / "Paste all Marked" which use now for an Animator. 
+
