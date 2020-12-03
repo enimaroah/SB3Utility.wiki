@@ -29,6 +29,8 @@ We still need the AssetBundleManifest for loading our list file. We can use the 
  Select the **MonoBehaviour[ItemComponent]** and delete it. See "Object Tree Help" at the bottom of the Object Tree for the shortcut. 
  For copying the MonoBehaviour[SEComponent] you can either drag it over to the title of the target Animator and then further down onto the target Transform **o_koi_stu_bir03_01**, or you can undock that target editor first and drag 'n drop a little easier. For the latter drag the title of the target editor to another place. 
 
+![image](https://user-images.githubusercontent.com/1881060/101071194-8d7ecd80-359c-11eb-8ea2-2dd3de6bc4eb.png) 
+
 We already know how to "Mark for Copying" / "Paste all Marked" which use now for an AudioClip. 
 
 
