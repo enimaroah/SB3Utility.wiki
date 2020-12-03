@@ -33,7 +33,7 @@ We still need the AssetBundleManifest for loading our list file. We can use the 
 
  ![image](https://user-images.githubusercontent.com/1881060/101073785-3e3a9c00-35a0-11eb-80cf-1e4a1979f786.png) 
  
- Select the **MonoBehaviour[ItemComponent]** and delete it. See "Object Tree Help" at the bottom of the Object Tree for the shortcut. 
+ Select the **MonoBehaviour[ItemComponent]** and delete it. See "Object Tree Help" at the bottom of the Object Tree for the shortcut. The MeshRenderer should be deleted likewise. 
  
  For copying the MonoBehaviour[SEComponent] you can either drag it over to the title of the target Animator and then further down onto the target Transform **o_koi_stu_bir03_01**, or you can undock that target editor first. Then the drag 'n drop is a little easier. For the latter drag the title of the target editor to another place. 
 
