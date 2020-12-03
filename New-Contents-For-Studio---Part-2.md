@@ -2,7 +2,8 @@
 
 The integration is a little easier than for an AudioClip, but making the contents is harder.
 
-1. We still need the AssetBundleManifest for loading our list file. We use the one we already created in the first part. And for this reason we can also use our list file and simply add new lists to it. 
+We still need the AssetBundleManifest for loading our list file. We use the one we already created in the first part. And for this reason we can also use our list file and simply add new lists to it. 
+1. In this example the 3DSE group (ID 11) and the original 環境音 category (ID 40) is extended with a new sound item. So in 00.unity3d you would select ItemList_00_11_40 and mark it for copying:
 
 ![image](https://user-images.githubusercontent.com/1881060/101062635-2d832980-3592-11eb-9e64-30d8dbe50379.png) 
 
