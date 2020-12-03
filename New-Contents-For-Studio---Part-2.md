@@ -11,4 +11,5 @@ When we mark a source asset for copying it gets underlined.
 
 ![image](https://user-images.githubusercontent.com/1881060/101062970-9074c080-3592-11eb-842e-9c940bd3c402.png) 
 
-We paste the marked asset into our list file. It gets named as our original and might get renamed to ItemList_18_11_40 for the same reason as had been explained in the first part.
+We paste the marked asset into our list file. It gets named as our original and might get renamed to ItemList_18_11_40 for the same reason as had been explained in the first part. The original items ended with ID 756. So our new item may look like this. 
+
