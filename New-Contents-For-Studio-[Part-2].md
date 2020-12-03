@@ -43,10 +43,7 @@ We still need the AssetBundleManifest for loading our list file. We can use the 
  
  ![image](https://user-images.githubusercontent.com/1881060/101071825-6d9bd980-359d-11eb-85ae-9718f194e2ae.png) 
   
- Great, but see into the Log window, we lost the reference to the original AudioClip: 
- **Warning! Reference to AudioClip khse_04 unhandled. Member _clip** 
- This is correct, because that AudioClip is not present in 38.unity3d. If an AudioClip with that name would have been present then it would have been silently got linked. 
- Prepare your external file
+ Great, prepare either your audio file or the AudioClip. Their names need to match when you "Replace ...".
 
 
 
