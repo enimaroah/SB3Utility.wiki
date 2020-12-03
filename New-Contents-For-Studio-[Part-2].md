@@ -22,6 +22,10 @@ We still need the AssetBundleManifest for loading our list file. We can use the 
 
 ![image](https://user-images.githubusercontent.com/1881060/101070076-26ace480-359b-11eb-85a8-86cc9bb02bfa.png) 
 
+ Where is our AudioClip here? Open that MonoBehaviour[SEComponent] with a double click. 
+
+ We already know how to "Mark for Copying" / "Paste all Marked" which use now for an AudioClip. 
+
  Next open a placeholder file. Any AssetBundle file would be okay, preferably one without much contents like studio\38.unity. Open an Animator in the placeholder file. 
 
  ![image](https://user-images.githubusercontent.com/1881060/101070398-9b801e80-359b-11eb-813f-3fac3720693e.png) 
@@ -33,8 +37,12 @@ We still need the AssetBundleManifest for loading our list file. We can use the 
 
  After deleting the ItemComponent MB and drag 'n dropping the SEComponent MB the target Animator looks like this: 
  
- ![image](https://user-images.githubusercontent.com/1881060/101071676-375e5a00-359d-11eb-8f4b-5b789d3ce38a.png) 
- 
- We already know how to "Mark for Copying" / "Paste all Marked" which use now for an AudioClip. 
+ ![image](https://user-images.githubusercontent.com/1881060/101071825-6d9bd980-359d-11eb-85ae-9718f194e2ae.png) 
+  
+ Great, but see into the Log window, we lost the reference to the original AudioClip: 
+ **Warning! Reference to AudioClip khse_04 unhandled. Member _clip** 
+ This is correct, because that AudioClip is not present in 38.unity3d. If an AudioClip with that name would have been present then it would have been silently got linked. 
+ Prepare your external file
+
 
 
