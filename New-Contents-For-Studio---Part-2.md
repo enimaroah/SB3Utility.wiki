@@ -3,14 +3,18 @@
 Such a 3DSE item is like other studio items but plays a sound with a volume according to the distance of the camera. The integration is a little easier than for an AudioClip, but making the contents is harder.
 
 We still need the AssetBundleManifest for loading our list file. We can use the one we already created in the first part. And when we do we can also use our list file and simply add new lists to it. 
-1. In this example the 3DSE group (ID 11) and the original 環境音 category (ID 40) is extended with a new sound item. So in 00.unity3d you would select ItemList_00_11_40 and mark it for copying:
-
-![image](https://user-images.githubusercontent.com/1881060/101062635-2d832980-3592-11eb-9e64-30d8dbe50379.png) 
-
-When we mark a source asset for copying it gets underlined. 
-
-![image](https://user-images.githubusercontent.com/1881060/101062970-9074c080-3592-11eb-842e-9c940bd3c402.png) 
-
-We paste the marked asset into our list file. It gets named as our original and might get renamed to ItemList_18_11_40 for the same reason as had been explained in the first part. The original items ended with ID 756. So our new item may look like this. 
-
-![image](https://user-images.githubusercontent.com/1881060/101065981-1e05df80-3596-11eb-9bc3-e9e19da03730.png)
+1. In this example the 3DSE group (ID 11) and the original 環境音 category (ID 40) is extended with a new sound item. So in 00.unity3d you would select ItemList_00_11_40 and mark it for copying: 
+ 
+ ![image](https://user-images.githubusercontent.com/1881060/101062635-2d832980-3592-11eb-9e64-30d8dbe50379.png) 
+ 
+ When we mark a source asset for copying it gets underlined. 
+ 
+ ![image](https://user-images.githubusercontent.com/1881060/101062970-9074c080-3592-11eb-842e-9c940bd3c402.png) 
+ 
+ We paste the marked asset into our list file. It gets named as our original and might get renamed to ItemList_18_11_40 for the same reason as had been explained in the first part. The original items ended with ID 756. So our new item may look like this. 
+ 
+ ![image](https://user-images.githubusercontent.com/1881060/101065981-1e05df80-3596-11eb-9bc3-e9e19da03730.png) 
+ 
+ ![image](https://user-images.githubusercontent.com/1881060/101066407-a5ebe980-3596-11eb-8da3-d87f9b3a755e.png) 
+ 
+2. Now the harder part for the contents file begins.
