@@ -18,9 +18,12 @@ We still need the AssetBundleManifest for loading our list file. We can use the 
  ![image](https://user-images.githubusercontent.com/1881060/101066407-a5ebe980-3596-11eb-8da3-d87f9b3a755e.png) 
  
 2. Now the harder part for the contents file begins. 
- Open studio/00.unity3d, then open **p_koi_stu_3dse00_00** because it is such a 3DSE sound item and we need the MonoBehaviour[SEComponent] in the root from it. 
+ Open studio\00.unity3d, then open **p_koi_stu_3dse00_00** because it is such a 3DSE sound item and we need the MonoBehaviour[SEComponent] in the root from it. 
 
+![image](https://user-images.githubusercontent.com/1881060/101070076-26ace480-359b-11eb-85a8-86cc9bb02bfa.png) 
+
+ Next open a placeholder file. Any AssetBundle file would be okay, preferably one without much contents like studio\38.unity. Open an Animator in the placeholder file. 
 We already know how to "Mark for Copying" / "Paste all Marked" which use now for an AudioClip. 
 
- Next open a placeholder file. Any AssetBundle file would be okay, preferably one without much contents
+
 
