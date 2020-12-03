@@ -43,7 +43,8 @@ We still need the AssetBundleManifest for loading our list file. We can use the 
  
  ![image](https://user-images.githubusercontent.com/1881060/101071825-6d9bd980-359d-11eb-85ae-9718f194e2ae.png) 
   
- Great, prepare either your audio file or the AudioClip. Their names need to match when you "Replace ...".
+ Great, prepare either your audio file or the AudioClip. Their names need to match when you "Replace ...". 
+ 
+ ![image](https://user-images.githubusercontent.com/1881060/101074451-054ef700-35a1-11eb-82c2-14c17ff5f92a.png) 
 
-
-
+ Finally "Save as..." into the folder and with the name you had used in the list entry. 
