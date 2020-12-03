@@ -23,10 +23,13 @@ We still need the AssetBundleManifest for loading our list file. We can use the 
 ![image](https://user-images.githubusercontent.com/1881060/101070076-26ace480-359b-11eb-85a8-86cc9bb02bfa.png) 
 
  Where is our AudioClip here? Open that MonoBehaviour[SEComponent] with a double click. 
+ 
+ ![image](https://user-images.githubusercontent.com/1881060/101072966-11d25000-359f-11eb-9c95-ba093804b789.png) 
 
- We already know how to "Mark for Copying" / "Paste all Marked" which use now for an AudioClip. 
+ Alright, so we know that it is **khse_04**. We already know how to "Mark for Copying" which we use now for this AudioClip. Switch to the Snd tab of that file and do so. 
 
- Next open a placeholder file. Any AssetBundle file would be okay, preferably one without much contents like studio\38.unity. Open an Animator in the placeholder file. 
+ Next open a placeholder file. Any AssetBundle file would be okay, preferably one without much contents like studio\38.unity. Use "Paste all Marked" to get the AudioClip into this file. Your selection window of marked assets may still include the list asset, uncheck it. 
+ Then open an Animator in the placeholder file. 
 
  ![image](https://user-images.githubusercontent.com/1881060/101070398-9b801e80-359b-11eb-813f-3fac3720693e.png) 
  
