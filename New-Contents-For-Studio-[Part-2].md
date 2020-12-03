@@ -39,9 +39,9 @@ We still need the AssetBundleManifest for loading our list file. We can use the 
 
  ![image](https://user-images.githubusercontent.com/1881060/101071194-8d7ecd80-359c-11eb-8ea2-2dd3de6bc4eb.png) 
 
- You can double click on the editor title to dock it back where it came from. After deleting the ItemComponent MB and drag 'n dropping the SEComponent MB the target Animator looks like this: 
+ You can double click on the editor title to dock it back where it came from. After deleting and drag 'n dropping the SEComponent MB the target Animator looks like this: 
  
- ![image](https://user-images.githubusercontent.com/1881060/101071825-6d9bd980-359d-11eb-85ae-9718f194e2ae.png) 
+ ![image](https://user-images.githubusercontent.com/1881060/101075842-d9347580-35a2-11eb-969d-2de281592cf3.png) 
   
  Great, prepare either your audio file or the AudioClip. Their names need to match when you "Replace ...". 
  
