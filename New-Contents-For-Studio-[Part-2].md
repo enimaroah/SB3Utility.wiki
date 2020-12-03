@@ -33,9 +33,8 @@ We still need the AssetBundleManifest for loading our list file. We can use the 
 
  After deleting the ItemComponent MB and drag 'n dropping the SEComponent MB the target Animator looks like this: 
  
- ![image](https://user-images.githubusercontent.com/1881060/101071380-d46cc300-359c-11eb-9760-869c02568416.png)
-
-We already know how to "Mark for Copying" / "Paste all Marked" which use now for an AudioClip. 
-
+ ![image](https://user-images.githubusercontent.com/1881060/101071676-375e5a00-359d-11eb-8f4b-5b789d3ce38a.png) 
+ 
+ We already know how to "Mark for Copying" / "Paste all Marked" which use now for an AudioClip. 
 
 
