@@ -1,6 +1,6 @@
 ### Integrating new contents into studio - the hard modded way
 
-The studio begins with loading all AssetBundleManifest files. They are stored in the **abdata** folder without extension. But they are regular AssetBundle files.
+The studio begins with loading all AssetBundleManifest assets. They are stored in files without extension in the **abdata** folder. But they are regular AssetBundle files.
 
 In this example we add some sounds. So the AssetBundleManifest file had been named **studioNewSounds**. 
 ![image](https://user-images.githubusercontent.com/1881060/100921051-4fba7000-34dc-11eb-80c8-e2b769c322ec.png) 
