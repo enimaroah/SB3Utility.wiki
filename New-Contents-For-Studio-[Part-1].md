@@ -10,7 +10,7 @@ Attention, this editor requires to "Apply" your changes with the button at the b
 This brings us to the counterpart of list files which integrate all other contents like accessories, clothes, heads, animations, etc. For the studio the list files are stored in studio/info. As can be seen in the AssetBundleManifest our list file for new sounds is called **NewSounds.unity3d**. 
 
 ![image](https://user-images.githubusercontent.com/1881060/100923074-f4d64800-34de-11eb-9efe-86569fdc8dcd.png) 
-1. Lets begin with **VoiceGroup_NewSounds**. "VoiceGroup_" must be followed by the list filename without extension. And as "group" suggests it defines the group with a group id and a display name. So this example defines group 39.
+1. Lets begin with **VoiceGroup_NewSounds**. "VoiceGroup_" must be followed by the list filename without extension. And as "group" suggests it defines the group with a group id and a display name. So this example defines a group with ID 39 and name "Group 39".
 2. **VoiceCategory_18_39** has an odd name! Yes, the first number in original category definitions is the filename and original filenames for list entries have only two digits. But those two digits are not tested for validity. You can use any two digits. The second number is our defined group id. So this example defines three categories.
 3. For each category there is a **Voice_{group id}_{category id}_00**. Each is a list of entries - sounds here. The first line in each of them seems to be a comment. The second line gives all columns a name. It is most likely not checked. You could translate it or leave it as it is. But further lines must be filled correctly. This is where you define your items and in this case sounds.
 
