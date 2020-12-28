@@ -19,11 +19,11 @@ Even better, the mesh looks like shortly after import, but it is now corrected a
 In Unity editor we create an AssetBundle file for the gloves: 
 
 In your project folder is an Assets/Editor folder e.g. ...\KKModdingTools\Assets\Editor. The following script will never be executed from the game, it is for Unity editor itself and removes unused bones from the imported meshes: [BlenderFBX_Postprocessor.cs](https://github.com/enimaroah/3D-Misc/blob/master/Unity/BlenderFBX_Postprocessor.cs). 
-1. Select the FBX file. I had put it into ...\KKModdingTools\Assets\Mods. Change the import options. Dont forget to **Apply**. 
+1. Select the FBX file. I had put it into ...\KKModdingTools\Assets\Mods. Change the import options. Don't forget to **Apply**. 
 
 ![KK_Clothes_Cycle 7](https://user-images.githubusercontent.com/1881060/96249100-f7bbbe80-0fac-11eb-8733-4168631a9288.png) 
 
-2. Drag the FBX file somewhere into the scene. Expand it there to reach p_o_gloves_long. Set the Layer to CHARA, confirm that you want that for childs as well, add a ChaClothesComponent MB in which you register the SkinnedMeshRenderer in rendNormal. 
+2. Drag the FBX file somewhere into the scene. Expand it there to reach p_o_gloves_long. Set the Layer to CHARA, confirm that you want that for children as well, add a ChaClothesComponent MB in which you register the SkinnedMeshRenderer in rendNormal. 
 
 3. Drag p_o_gloves_long down to create a prefab and assign an AssetBundle filename. 
 
@@ -36,6 +36,6 @@ Then build the AssetBundle, or zipmod and test it in game.
 Inspecting the AssetBundle has some surprises for us. 
 ![KK_Clothes_Cycle 10](https://user-images.githubusercontent.com/1881060/96248915-a9a6bb00-0fac-11eb-95ea-ca9da3dc9750.png)
 
-1. The bounding box of the mesh greatly differs from the original. That is because of the Bind Poses - Bone Matrices in Sb3UGS. They are a remainder of Blender's FBX importer when the local coordinates were transformed for breaking free from the Bone Parent or from Blender's "Apply" of the translation. For that reason Sb3UGS shows unmatching Bind Poses in the tooltip. This means that the mesh in not in "Rest Pose", and computing the rest pose in that state would shift the mesh in an unwanted way. If we would want to revert that in Sb3UGS, we would use the FBX exported from Blender using "WorldCoordinate" option and additionally we would have to compute the "Rest Pose" after replacement.
+1. The bounding box of the mesh greatly differs from the original. That is because of the Bind Poses - Bone Matrices in Sb3UGS. They are a remainder of Blender's FBX importer when the local coordinates were transformed for breaking free from the Bone Parent or from Blender's "Apply" of the translation. For that reason Sb3UGS shows mismatching Bind Poses in the tooltip. This means that the mesh in not in "Rest Pose", and computing the rest pose in that state would shift the mesh in an unwanted way. If we would want to revert that in Sb3UGS, we would use the FBX exported from Blender using "WorldCoordinate" option and additionally we would have to compute the "Rest Pose" after replacement.
 
 2. The number of Bone Hashes is still very high and not aligned with Bones / Bind Pose. Luckily, Unity doesn't use them. Their hash values are computed for the original hierarchy beginning with Armature which is not longer inside the prefab.
